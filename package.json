@@ -1,0 +1,21 @@
+{
+  "name": "codesfortomorrow_machine_task--sanjeev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharmacft/codesfortomorrow_machine_task--sanjeev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sharmacft/codesfortomorrow_machine_task--sanjeev/issues"
+  },
+  "homepage": "https://github.com/sharmacft/codesfortomorrow_machine_task--sanjeev#readme"
+}
